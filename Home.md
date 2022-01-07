@@ -7,3 +7,30 @@ As mentioned in the repo [README.MD](https://github.com/TechWiz-3/newYearsResolu
 * reminders
 * nextDateReminder
 
+## Functions and Events
+
+`on_ready (event)`
+
+`help (slash_cmd)`
+
+`get_started (slash_cmd)`
+
+`newyeargoal (slash_cmd)`
+
+`view_goals (slash_cmd)`
+
+`view_ids (slash_cmd)`
+
+`remindme (slash_cmd)`
+
+`goal_achieved (slash_cmd)`
+
+`stop_remindng (slash_cmd)`
+
+`change_reminder_interval (slash_cmd)`
+
+`clear_goals (slash_cmd)`
+
+`next_reminder (slash_cmd)`
+
+
