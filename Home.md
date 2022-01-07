@@ -7,7 +7,7 @@ As mentioned in the repo [README.MD](https://github.com/TechWiz-3/newYearsResolu
 * reminders
 * nextDateReminder
 
-## Functions and Events
+## Functions
 
 `on_ready (event)`
 
